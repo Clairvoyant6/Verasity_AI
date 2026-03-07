@@ -5,6 +5,7 @@ generator client {
 
 datasource db {
   provider = "postgresql"
+  url = env("postgresql://postgres.qthkmlroyxovtvnnytse:gammaixixc@//752016@aws-1-ap-southeast-2.pooler.supabase.com:5432/postgres")
 }
 
 model User {
